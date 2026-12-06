@@ -152,6 +152,12 @@ Con Flutter 3.47.9 (Dart 3.13.7) se corrió `flutter analyze` sin observaciones 
 
 Lo escribió James V con ayuda de herramientas de IA, y lo revisa la comunidad. Los ejemplos, los negocios y las personas son inventados. Las explicaciones citan la documentación oficial de [Dart](https://dart.dev) y [Flutter](https://docs.flutter.dev), que es donde tenés que ir cuando querás más detalle.
 
+## Colaboradores
+
+Gracias a quienes aportan a este repo. Cuando tu PR se fusiona, quien lo revisa te agrega aquí con lo que hiciste.
+
+- [@Dio77799](https://github.com/Dio77799): autor y mantenimiento
+
 ## Licencia
 
 [MIT](LICENSE). Podés usar, copiar y adaptar el material, también para enseñar, siempre que dejés el aviso de la licencia.
